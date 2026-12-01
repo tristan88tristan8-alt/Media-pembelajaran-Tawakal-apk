@@ -1,11 +1,19 @@
-<div align="center">
+# Belajar Tawakal — Media Pembelajaran Agama Islam (Kelompok 1)
 
-<img width="1200" height="475" alt="GHBanner" src="https://github.com/user-attachments/assets/0aa67016-6eaf-458a-adb2-6e31a0763ed6" />
+Aplikasi web progresif (PWA) mobile-first tentang **Memahami Tawakal kepada Allah SWT**.
 
-  <h1>Built with AI Studio</h2>
+## Cara Menjalankan di GitHub Pages
 
-  <p>The fastest path from prompt to production with Gemini.</p>
+1. Unggah seluruh berkas proyek ini ke repositori GitHub Anda (branch `main` atau `master`).
+2. Buka tab **Settings** → **Pages** di repositori GitHub Anda.
+3. Pada bagian **Build and deployment → Source**, pilih **GitHub Actions**.
+4. Workflow otomatis akan membangun aplikasi dan menayangkan situs di alamat `https://<username>.github.io/<nama-repo>/`.
 
-  <a href="https://aistudio.google.com/apps">Start building</a>
+> Jika Anda memilih **Deploy from a branch (`main` / `(root)`)**, aplikasi tetap dapat dibuka langsung dari `index.html` dengan jalur aset relatif.
 
-</div>
+## Menjalankan Secara Lokal
+
+```bash
+npm install
+npm run dev
+```

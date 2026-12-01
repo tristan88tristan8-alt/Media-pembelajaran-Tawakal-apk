@@ -1,0 +1,6 @@
+{
+  "name": "Belajar Tawakal",
+  "description": "Media pembelajaran Agama Islam interaktif oleh Kelompok 1 tentang Memahami Tawakal kepada Allah SWT.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

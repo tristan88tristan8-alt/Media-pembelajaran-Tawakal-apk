@@ -1,0 +1,39 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#132F61"/>
+      <stop offset="55%" stop-color="#0B1E3F"/>
+      <stop offset="100%" stop-color="#061228"/>
+    </linearGradient>
+    <radialGradient id="halo" cx="50%" cy="44%" r="48%">
+      <stop offset="0%" stop-color="#4FB8B0" stop-opacity="0.32"/>
+      <stop offset="65%" stop-color="#D4AF37" stop-opacity="0.14"/>
+      <stop offset="100%" stop-color="#0B1E3F" stop-opacity="0"/>
+    </radialGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#FFE89E"/>
+      <stop offset="45%" stop-color="#E5BE46"/>
+      <stop offset="100%" stop-color="#AE8216"/>
+    </linearGradient>
+    <linearGradient id="page" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF7"/>
+      <stop offset="100%" stop-color="#F2E2BF"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="112" fill="url(#bg)"/>
+  <rect width="512" height="512" rx="112" fill="url(#halo)"/>
+  <!-- Subtle Outer Gold Ring -->
+  <circle cx="256" cy="256" r="196" fill="none" stroke="url(#gold)" stroke-width="6" opacity="0.38"/>
+  <!-- Glowing Crescent Moon & Star -->
+  <path d="M268 96 A74 74 0 1 0 344 196 A58 58 0 1 1 268 96 Z" fill="url(#gold)"/>
+  <path d="M322 108 L329 125 L346 132 L329 139 L322 156 L315 139 L298 132 L315 125 Z" fill="#FFF3BD"/>
+  <!-- Open Illuminated Al-Qur'an -->
+  <g transform="translate(0, 12)">
+    <path d="M108 242 Q182 204 256 244 Q330 204 404 242 L386 362 Q321 324 256 356 Q191 324 126 362 Z" fill="#1C6B57" stroke="url(#gold)" stroke-width="10" stroke-linejoin="round"/>
+    <path d="M126 248 Q190 218 256 250 L256 344 Q191 314 138 348 Z" fill="url(#page)"/>
+    <path d="M386 248 Q322 218 256 250 L256 344 Q321 314 374 348 Z" fill="#F5E9CE"/>
+    <line x1="256" y1="246" x2="256" y2="352" stroke="#D4AF37" stroke-width="7" stroke-linecap="round"/>
+    <path d="M156 266 Q196 252 232 268 M154 290 Q196 276 232 292 M152 314 Q196 300 232 316" fill="none" stroke="#2D8B78" stroke-width="7" stroke-linecap="round"/>
+    <path d="M280 268 Q316 252 356 266 M280 292 Q316 276 358 290 M280 316 Q316 300 360 314" fill="none" stroke="#2D8B78" stroke-width="7" stroke-linecap="round"/>
+  </g>
+</svg>
